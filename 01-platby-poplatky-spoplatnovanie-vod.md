@@ -92,6 +92,10 @@ Odsek 3 určuje, že platba sa platí na základe písomnej zmluvy so správcom 
 
 Príklad: Priemyselný podnik odobral v marci 40 000 m3 povrchovej vody meranej vlastným určeným meradlom; platbu vypočíta ako 40 000 m3 krát cena podľa rozhodnutia úradu a uhradí ju do 25. apríla.
 
+**Písomná zmluva a odber bez podpisu.** Krajský súd pri výklade odseku 3 v znení rozhodnom pre posudzovaný odber oddelil povinnosť platiť za odobratú vodu od otázky povinnosti podpísať zmluvu. Vec vrátil na ďalšie dokazovanie o výške nároku. Jeho vtedajšia kvalifikácia nároku ako škody nepredstavuje konečný výsledok sporu.
+
+*Krajský súd v Prešove, uznesenie zo dňa 16. 10. 2014, [3Cob/60/2014](https://obcan.justice.sk/content/public/item/c68dbdb5-e08c-419a-acd6-259a4c17bf7d), ECLI:SK:KSPO:2014:8812214013.2.*
+
 ### § 4 — Platby za využívanie hydroenergetického potenciálu vodných tokov
 
 **Znenie predpisu:**
